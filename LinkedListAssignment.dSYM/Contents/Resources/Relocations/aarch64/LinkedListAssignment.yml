@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/sahilsahil/Desktop/bootcamp_propeers_2026/LinkedListAssignment'
+relocations:     []
+...
